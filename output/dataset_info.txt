@@ -1,0 +1,70 @@
+=== HEAD ===
+   maker    model   mileage  manufacture_year  engine_displacement  engine_power body_type color_slug  stk_year transmission  door_count  seat_count fuel_type                   date_created                date_last_seen  price_eur
+0   ford   galaxy  151000.0            2011.0               2000.0         103.0       NaN        NaN       NaN          man         5.0         7.0    diesel  2015-11-14 18:10:06.838319+00  2016-01-27 20:40:15.46361+00   10584.75
+1  skoda  octavia  143476.0            2012.0               2000.0          81.0       NaN        NaN       NaN          man         5.0         5.0    diesel  2015-11-14 18:10:06.853411+00  2016-01-27 20:40:15.46361+00    8882.31
+2    bmw      NaN   97676.0            2010.0               1995.0          85.0       NaN        NaN       NaN          man         5.0         5.0    diesel  2015-11-14 18:10:06.861792+00  2016-01-27 20:40:15.46361+00   12065.06
+3  skoda    fabia  111970.0            2004.0               1200.0          47.0       NaN        NaN       NaN          man         5.0         5.0  gasoline  2015-11-14 18:10:06.872313+00  2016-01-27 20:40:15.46361+00    2960.77
+4  skoda    fabia  128886.0            2004.0               1200.0          47.0       NaN        NaN       NaN          man         5.0         5.0  gasoline  2015-11-14 18:10:06.880335+00  2016-01-27 20:40:15.46361+00    2738.71
+
+=== SHAPE ===
+(3552912, 16)
+
+=== INFO ===
+<class 'pandas.DataFrame'>
+RangeIndex: 3552912 entries, 0 to 3552911
+Data columns (total 16 columns):
+ #   Column               Dtype  
+---  ------               -----  
+ 0   maker                str    
+ 1   model                str    
+ 2   mileage              float64
+ 3   manufacture_year     float64
+ 4   engine_displacement  float64
+ 5   engine_power         float64
+ 6   body_type            str    
+ 7   color_slug           str    
+ 8   stk_year             float64
+ 9   transmission         str    
+ 10  door_count           float64
+ 11  seat_count           float64
+ 12  fuel_type            str    
+ 13  date_created         str    
+ 14  date_last_seen       str    
+ 15  price_eur            float64
+dtypes: float64(8), str(8)
+memory usage: 433.7 MB
+
+=== DESCRIBE ===
+          maker    model       mileage  manufacture_year  engine_displacement  engine_power body_type color_slug       stk_year transmission    door_count    seat_count fuel_type                   date_created                date_last_seen     price_eur
+count   3033997  2419551  3.190328e+06      3.182334e+06         2.809498e+06  2.998035e+06   2429998     209501  536105.000000      2811282  2.462846e+06  2.265813e+06   1705306                        3552912                       3552912  3.552912e+06
+unique       46     1012           NaN               NaN                  NaN           NaN         9         14            NaN            2           NaN           NaN         5                        3552912                       3355057           NaN
+top       skoda  octavia           NaN               NaN                  NaN           NaN     other      black            NaN          man           NaN           NaN  gasoline  2015-11-14 18:10:06.838319+00  2016-01-27 20:40:15.46361+00           NaN
+freq     313830   129563           NaN               NaN                  NaN           NaN   1964289      42931            NaN      2021990           NaN           NaN    902222                              1                        197856           NaN
+mean        NaN      NaN  1.158140e+05      2.000871e+03         2.043958e+03  9.846796e+01       NaN        NaN    2021.472590          NaN  4.052180e+00  4.869694e+00       NaN                            NaN                           NaN  1.625812e+06
+std         NaN      NaN  3.422508e+05      8.172588e+01         1.973958e+03  4.907309e+01       NaN        NaN     140.476724          NaN  9.911850e-01  1.212611e+00       NaN                            NaN                           NaN  2.025622e+09
+min         NaN      NaN  0.000000e+00      0.000000e+00         0.000000e+00  1.000000e+00       NaN        NaN    2015.000000          NaN  0.000000e+00  0.000000e+00       NaN                            NaN                           NaN  4.000000e-02
+25%         NaN      NaN  1.880000e+04      2.004000e+03         1.400000e+03  6.800000e+01       NaN        NaN    2017.000000          NaN  4.000000e+00  5.000000e+00       NaN                            NaN                           NaN  1.295340e+03
+50%         NaN      NaN  8.641500e+04      2.009000e+03         1.798000e+03  8.600000e+01       NaN        NaN    2017.000000          NaN  4.000000e+00  5.000000e+00       NaN                            NaN                           NaN  7.364910e+03
+75%         NaN      NaN  1.580250e+05      2.013000e+03         1.997000e+03  1.100000e+02       NaN        NaN    2018.000000          NaN  5.000000e+00  5.000000e+00       NaN                            NaN                           NaN  1.628423e+04
+max         NaN      NaN  9.999999e+06      2.017000e+03         3.276700e+04  2.237000e+03       NaN        NaN    9990.000000          NaN  7.700000e+01  5.170000e+02       NaN                            NaN                           NaN  2.706149e+12
+
+=== Null Values ===
+maker                   518915
+model                  1133361
+mileage                 362584
+manufacture_year        370578
+engine_displacement     743414
+engine_power            554877
+body_type              1122914
+color_slug             3343411
+stk_year               3016807
+transmission            741630
+door_count             1090066
+seat_count             1287099
+fuel_type              1847606
+date_created                 0
+date_last_seen               0
+price_eur                    0
+
+=== Duplicated Values ===
+0
