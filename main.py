@@ -86,11 +86,29 @@ print("\n")
 # print("=== INFO after dropping duplicates ===\n")
 # print(df.info())
 
-# Dropping Un-necessary columns
+# Heatmap for null values
+sns.heatmap(df.isnull(), cbar=False, cmap="Blues", yticklabels=False)
+plt.title("Null Values Heatmap (1)")
+plt.savefig("output/EDA/null_values_heatmap(1).png")
 
+# Dropping Un-necessary columns
+df.drop(columns=["date_created", "date_last_seen", "color_slug"], inplace=True)
+
+numerical_columns = df.select_dtypes(include=[np.number]).columns
+print("Numerical Columns:\n")
+print(numerical_columns)
+print("\n")
+
+categorical_columns = df.select_dtypes(include=["object", "category"]).columns
+print("\nCategorical Columns:\n")
+print(categorical_columns)
+print("\n")
+
+# Drop the columns with more than 50% null values
+# df.drop(columns=df.columns[df.isnull().sum() > len(df) * 0.5], inplace=True)
 
 # Heatmap for null values
 sns.heatmap(df.isnull(), cbar=False, cmap="Blues", yticklabels=False)
-plt.title("Null Values Heatmap")
-plt.savefig("output/EDA/null_values_heatmap.png")
+plt.title("Null Values Heatmap (2)")
+plt.savefig("output/EDA/null_values_heatmap(2).png")
 
